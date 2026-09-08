@@ -1,0 +1,433 @@
+{
+    "tube_template": {
+        "description": "",
+        "fill": "neon/argon/neon-pen/argon-pen/vacuum/etc",
+        "series": "Series",
+        "alias": ["Alias"],
+        "origin": ["Country"],
+        "manufacturer": ["Company"],
+        "type": "nixie/indicator/trigger/dekatron/regulator/arrestor/other",
+        "ext_base": true,
+        "socket": "Socket",
+        "pin_base": "Base",
+        "tube_params": {
+            "v_ignition": 200,
+            "v_sustain": 150,
+            "i_operating": 0.002,
+            "dimensions": {
+                "dia": 20,
+                "height": 35
+            }
+        },
+        "nixie_params": {
+            "variants": [],
+            "view": "top",
+            "longlife": true,
+            "flat_top": true,
+            "symbols": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
+            "i_dp": 0.0005,
+            "sym_height": 15
+        }
+    },
+    "tubes": {
+        "IN-1": {
+            "description": "The first soviet nixie tube",
+            "leads": "loose",
+            "fill": "lp-neon",
+            "series": "IN",
+            "alias": ["ИН-1"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Sovtek", "Reflector"],
+            "type": "nixie",
+            "ext_base": true,
+            "socket": "U11",
+            "tube_params": {
+                "view": "top",
+                "v_ignition": 170,
+                "v_drop": 135,
+                "i_operating": 0.0025,
+                "dimensions": {
+                    "dia": 35,
+                    "height": 65
+                }
+            },
+            "nixie_params": {
+                "symbols": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
+                "sym_height": 18
+            }
+        },
+        "IN-2": {
+            "description": "",
+            "leads": "rigid",
+            "fill": "lp-neon",
+            "series": "IN",
+            "alias": ["ИН-2"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Anod"],
+            "type": "nixie",
+            "pin_base": "RSH27",
+            "tube_params": {
+                "view": "top",
+                "v_ignition": 170,
+                "v_drop": 150,
+                "i_operating": 0.0015
+            },
+            "nixie_params": {
+                "symbols": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
+                "sym_height": 9
+            }
+        },
+        "IN-3": {
+            "description": "",
+            "leads": "loose",
+            "fill": "lp-neon",
+            "series": "IN",
+            "alias": ["ИН-3"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Gazotron"],
+            "type": "indicator",
+            "tube_params": {
+                "view": "side",
+                "v_ignition": 60,
+                "v_drop": 55,
+                "i_operating": 0.0008
+            }
+        },
+        "IN-3B": {
+            "description": "",
+            "leads": "loose",
+            "fill": "lp-neon-pen",
+            "series": "IN",
+            "alias": ["ИН-3V"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Gazotron"],
+            "type": "indicator",
+            "tube_params": {
+                "view": "side",
+                "v_ignition": 0,
+                "v_drop": 0,
+                "i_operating": 0
+            }
+        },
+        "IN-4": {
+            "description": "",
+            "leads": "rigid",
+            "fill": "lp-neon",
+            "series": "IN",
+            "alias": ["ИН-4"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Gazotron"],
+            "type": "nixie",
+            "pin_base": "RSH31",
+            "tube_params": {
+                "view": "top",
+                "v_ignition": 170,
+                "v_drop": 150,
+                "i_operating": 0.0025,
+                "dimensions": {
+                    "dia": 31,
+                    "height": 45
+                }
+            },
+            "nixie_params": {
+                "symbols": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
+                "sym_height": 17
+            }
+        },
+        "IN-5A": {
+            "description": "",
+            "leads": "rigid",
+            "fill": "lp-neon",
+            "series": "IN",
+            "alias": ["ИН-5A"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Gazotron"],
+            "type": "nixie",
+            "pin_base": "RSH27",
+            "tube_params": {
+                "view": "top",
+                "v_ignition": 170,
+                "v_drop": 150,
+                "i_operating": 0.0015
+            },
+            "nixie_params": {
+                "symbols": ["(X)", "X", "y"],
+                "sym_height": 9
+            }
+        },
+        "IN-5B": {
+            "description": "",
+            "leads": "rigid",
+            "fill": "lp-neon",
+            "series": "IN",
+            "alias": ["ИН-5V"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Gazotron"],
+            "type": "nixie",
+            "pin_base": "RSH27",
+            "tube_params": {
+                "view": "top",
+                "v_ignition": 170,
+                "v_drop": 150,
+                "i_operating": 0.0015
+            },
+            "nixie_params": {
+                "symbols": ["Ч", "S", "y"],
+                "sym_height": 9
+            }
+        },
+        "IN-6": {
+            "description": "",
+            "leads": "loose",
+            "fill": "lp-neon",
+            "series": "IN",
+            "alias": ["ИН-6"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Gazotron"],
+            "type": "trigger",
+            "tube_params": {
+                "view": "top",
+                "v_ignition": 140,
+                "v_drop": 87,
+                "i_operating": 0.00015
+            }
+        },
+        "IN-7": {
+            "description": "",
+            "leads": "rigid",
+            "fill": "lp-neon",
+            "series": "IN",
+            "alias": ["ИН-7"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Gazotron"],
+            "type": "nixie",
+            "pin_base": "RSH31",
+            "tube_params": {
+                "view": "top",
+                "v_ignition": 170,
+                "v_drop": 150,
+                "i_operating": 0.0025,
+                "dimensions": {
+                    "dia": 31,
+                    "height": 45
+                }
+            },
+            "nixie_params": {
+                "symbols": ["+", "-", "Ω", "к", "П", "m", "M", "A", "V"],
+                "sym_height": 17
+            }
+        },
+        "IN-7A": {
+            "description": "",
+            "leads": "rigid",
+            "fill": "lp-neon",
+            "series": "IN",
+            "alias": ["ИН-7A"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Gazotron"],
+            "type": "nixie",
+            "pin_base": "RSH31",
+            "tube_params": {
+                "view": "top",
+                "v_ignition": 170,
+                "v_drop": 150,
+                "i_operating": 0.0025,
+                "dimensions": {
+                    "dia": 31,
+                    "height": 45
+                }
+            },
+            "nixie_params": {
+                "symbols": ["+", "-", "µ", "к", "П", "m", "M", "%"],
+                "sym_height": 17
+            }
+        },
+        "IN-7B": {
+            "description": "",
+            "leads": "rigid",
+            "fill": "lp-neon",
+            "series": "IN",
+            "alias": ["ИН-7V"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Gazotron"],
+            "type": "nixie",
+            "pin_base": "RSH31",
+            "tube_params": {
+                "view": "top",
+                "v_ignition": 170,
+                "v_drop": 150,
+                "i_operating": 0.0025,
+                "dimensions": {
+                    "dia": 31,
+                    "height": 45
+                }
+            },
+            "nixie_params": {
+                "symbols": ["Ω", "V", "㎐", "S"],
+                "sym_height": 17
+            }
+        },
+        "IN-8": {
+            "description": "",
+            "leads": "rigid",
+            "fill": "lp-neon-pen",
+            "series": "IN",
+            "alias": ["ИН-8"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Melz"],
+            "type": "nixie",
+            "pin_base": "RSH27",
+            "socket": "PL27-1pd",
+            "tube_params": {
+                "view": "side",
+                "v_ignition": 170,
+                "v_drop": 150,
+                "i_operating": 0.0025,
+                "dimensions": {
+                    "dia": 19,
+                    "height": 62
+                }
+            },
+            "nixie_params": {
+                "symbols": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
+                "sym_height": 18
+            }
+        },
+        "IN-8-2": {
+            "description": "",
+            "leads": "loose",
+            "fill": "lp-neon-pen",
+            "series": "IN",
+            "alias": ["ИН-8-2"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Melz"],
+            "type": "nixie",
+            "pin_base": "RSH27",
+            "socket": "PL27-1pd",
+            "tube_params": {
+                "view": "side",
+                "v_ignition": 170,
+                "v_drop": 150,
+                "i_operating": 0.0025,
+                "dimensions": {
+                    "dia": 19,
+                    "height": 62
+                }
+            },
+            "nixie_params": {
+                "symbols": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "RHDP"],
+                "sym_height": 18
+            }
+        },
+        "IN-9": {
+            "description": "",
+            "leads": "loose",
+            "fill": "lp-neon-pen",
+            "series": "IN",
+            "alias": ["ИН-9"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": ["Anod"],
+            "type": "bargraph",
+            "pin_base": "RSH27",
+            "socket": "PL27-1pd",
+            "tube_params": {
+                "view": "side",
+                "v_ignition": 140,
+                "v_drop": 0,
+                "i_operating": 0.012,
+                "dimensions": {
+                    "dia": 10,
+                    "height": 140
+                }
+            }
+        },
+        "IN-12A": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-12B": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-13": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-14": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-15A": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-15B": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-16": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-17": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-18": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-19": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-19A": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-19B": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-19V": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-20": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-21": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-23": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-24": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-28": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-34-1": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-35": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-36": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        },
+        "IN-18s": {
+            "description": "",
+            "fill": "lp-neon-pen"
+        }
+    }
+}

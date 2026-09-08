@@ -1,0 +1,85 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Tube Calc</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../font/montserrat.css">
+    <link rel="stylesheet" href="../../font/firacode.css">
+</head>
+<div class="navi">
+    <a href="../../" class="link home">Home</a><br>
+    <a href="../../tools/" class="link tools">Tools</a><br>
+    <a href="../../tubes/" class="link tubes">Tubes</a><br>
+</div>
+<body class="site">
+    <h2>Neon Tube Calculator</h2>
+    <h3>A simple little design helper</h3>
+    <h3><br></h3>
+    <table>
+        <tr>
+            <th>
+                Supply Voltage (V)
+                <br>
+                <input name="number" class="supply" value="170">
+            </th>
+            <th>
+                Tube Drop (V)
+                <br>
+                <input name="number" class="drop" value="140">
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <h3><br></h3>
+                Current (mA)
+                <br>
+                <input name="number" class="current" value="2.5">
+            </th>
+            <th>
+                <h3><br></h3>
+                Tube Count
+                <br>
+                <input name="number" class="count" value="6">
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <h3><br></h3>
+                Anode Resistance
+                <br>
+                <span class="resistor">0</span> Ohms
+                <br>
+                <span class="wattage">0</span> W
+            </th>
+            <th>
+                <h3><br></h3>
+                Power Consumption
+                <br>
+                <span class="power">0</span> Watts
+                <br>
+                <span class="powsum">0</span> Watts (Net)
+            </th>
+        </tr>
+        <tr>
+            <th>
+                
+                <h3><br></h3>
+                Supply Safe Minimums
+                <h5>(80-90% Efficiency)</h5>
+                <span class="curreq">0</span> mA
+                <br>
+                <span class="powreq">0</span> VA
+            </th>
+        </tr>
+    </table>
+</body>
+<footer>
+    <br><br><br>
+    <div class="copyright stuck">
+        <div class="copyrightLabel">Copyright (c) 2026<br>FeriNixie</div>
+    </div>
+</footer>
+<script src="js/index.js"></script>
+</html>
