@@ -124,6 +124,10 @@ h3 {
     color: gray;
 }
 
+h3 * {
+    color: gray;
+}
+
 h3.mobile {
     font-size: 0.7em;
     height: fit-content;
@@ -178,6 +182,10 @@ input:read-only {
 .outputs_table th {
     font-weight: normal;
     padding: 1em;
+}
+
+.outputs_table {
+    column-count: 2;
 }
 
 .tube_table td {

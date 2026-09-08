@@ -11,4 +11,6 @@ function mobile() {
     || navigator.userAgent.includes("Android");
 }
 
-if (mobile()) document.querySelectorAll('body, body *').forEach(element => { element.classList.add('mobile') });
+if (mobile()) {
+    document.querySelectorAll('body, body *').forEach(element => { element.classList.add('mobile') });
+}

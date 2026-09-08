@@ -1,6 +1,7 @@
 let tube_data = {};
 let tube_entries = [];
 let tube_count = 0;
+let on_mobile = false;
 
 let db_status = document.querySelector(".db_status");
 let search_bar = document.querySelector(".search");
@@ -202,6 +203,9 @@ function createSection(tube) {
 function buildTable(list) {
     outputs_table.innerHTML = "";
     let width = 3;
+    if (on_mobile) {
+        width = 2;
+    }
     let len = list.results.length;
     let height = Math.ceil(len / width);
 
@@ -218,7 +222,7 @@ function buildTable(list) {
                 curSet += createSection(list.results[l]);
                 curRow++;
             }
-            if (curRow == 3 || l == (len - 1)) {
+            if (curRow == width || l == (len - 1)) {
                 outputs_table.innerHTML += createRow(curSet);
                 curSet = "";
                 curRow = 0;
@@ -231,3 +235,5 @@ function buildTable(list) {
         }
     }
 }
+
+if (mobile()) on_mobile = true;
