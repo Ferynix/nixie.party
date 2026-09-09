@@ -11,6 +11,10 @@
         "socket": "Socket",
         "pin_base": "Base",
         "tube_params": {
+            "variants": [],
+            "flat_top": true,
+            "view": "top/side/other",
+            "g_mass": "30",
             "v_ignition": 200,
             "v_sustain": 150,
             "i_operating": 0.002,
@@ -20,24 +24,20 @@
             }
         },
         "nixie_params": {
-            "variants": [],
-            "view": "top",
-            "longlife": true,
-            "flat_top": true,
             "symbols": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
-            "i_dp": 0.0005,
-            "sym_height": 15
+            "sym_height": 15,
+            "i_dp": 0.0005
         }
     },
     "tubes": {
         "IN-1": {
             "description": "The first soviet nixie tube",
-            "leads": "loose",
+            "leads": "rigid",
             "fill": "lp-neon",
             "series": "IN",
             "alias": ["ИН-1"],
             "origin": ["USSR", "Russia"],
-            "manufacturer": ["Sovtek", "Reflector"],
+            "manufacturer": ["Sovtek", "Reflector", "Anod"],
             "type": "nixie",
             "ext_base": true,
             "socket": "U11",
@@ -48,7 +48,7 @@
                 "i_operating": 0.0025,
                 "dimensions": {
                     "dia": 35,
-                    "height": 65
+                    "height": 50
                 }
             },
             "nixie_params": {
@@ -126,7 +126,7 @@
                 "i_operating": 0.0025,
                 "dimensions": {
                     "dia": 31,
-                    "height": 45
+                    "height": 31
                 }
             },
             "nixie_params": {
@@ -209,7 +209,7 @@
                 "i_operating": 0.0025,
                 "dimensions": {
                     "dia": 31,
-                    "height": 45
+                    "height": 31
                 }
             },
             "nixie_params": {
@@ -234,7 +234,7 @@
                 "i_operating": 0.0025,
                 "dimensions": {
                     "dia": 31,
-                    "height": 45
+                    "height": 31
                 }
             },
             "nixie_params": {
@@ -259,7 +259,7 @@
                 "i_operating": 0.0025,
                 "dimensions": {
                     "dia": 31,
-                    "height": 45
+                    "height": 31
                 }
             },
             "nixie_params": {
@@ -285,7 +285,7 @@
                 "i_operating": 0.0025,
                 "dimensions": {
                     "dia": 19,
-                    "height": 62
+                    "height": 55
                 }
             },
             "nixie_params": {
@@ -374,8 +374,31 @@
             "fill": "lp-neon-pen"
         },
         "IN-18": {
-            "description": "",
-            "fill": "lp-neon-pen"
+            "description": "The largest numeric nixie tube produced by the soviets",
+            "leads": "rigid",
+            "fill": "lp-neon-pen",
+            "series": "IN",
+            "alias": ["ИН-18"],
+            "origin": ["USSR", "Russia"],
+            "manufacturer": [""],
+            "type": "nixie",
+            "pin_base": "RSH31",
+            "socket": "PL31",
+            "tube_params": {
+                "view": "side",
+                "g_mass": 35,
+                "v_ignition": 170,
+                "v_drop": 150,
+                "i_operating": 0.006,
+                "dimensions": {
+                    "dia": 31,
+                    "height": 71
+                }
+            },
+            "nixie_params": {
+                "symbols": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
+                "sym_height": 40
+            }
         },
         "IN-19": {
             "description": "",
@@ -427,7 +450,53 @@
         },
         "IN-18s": {
             "description": "",
-            "fill": "lp-neon-pen"
+            "leads": "rigid",
+            "fill": "lp-neon-pen",
+            "series": "",
+            "origin": ["China"],
+            "manufacturer": ["Inixie"],
+            "type": "nixie",
+            "pin_base": "RSH31",
+            "socket": "PL31",
+            "tube_params": {
+                "view": "side",
+                "g_mass": 40,
+                "v_ignition": 170,
+                "v_drop": 140,
+                "i_operating": 0.004,
+                "dimensions": {
+                    "dia": 30,
+                    "height": 69
+                }
+            },
+            "nixie_params": {
+                "symbols": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
+                "sym_height": 36.6
+            }
+        },
+        "DGM-01": {
+            "description": "",
+            "leads": "rigid",
+            "fill": "lp-neon-pen",
+            "series": "",
+            "origin": ["China"],
+            "manufacturer": ["Inixie"],
+            "type": "nixie",
+            "tube_params": {
+                "view": "side",
+                "g_mass": 35,
+                "v_ignition": 170,
+                "v_drop": 140,
+                "i_operating": 0.004,
+                "dimensions": {
+                    "dia": 30,
+                    "height": 69
+                }
+            },
+            "nixie_params": {
+                "symbols": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
+                "sym_height": 38
+            }
         }
     }
 }
