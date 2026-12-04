@@ -34,18 +34,20 @@
         <span>Before starting anything, you must understand-</span>
         <h3><br></h3>
         <p>
-            Nixies are driven with high voltage, often exceeding 170V. Misuse or carelessness can result in injury or even death.
-            Never handle your high-voltage source with both hands, and avoid touching electrical surfaces where possible.
+            Nixies are driven with high voltage, often exceeding 170Vdc. Misuse or carelessness can result in injury or even death.
+            Never handle a high-voltage source with both hands, and avoid touching electrically connected surfaces where possible.
             I would not advise buying or handling high-voltage sources if you are completely new to electronics or electrical safety.
         </p>
         <h3><br></h3>
         <h2>Power Supplies</h2>
         <h3><br></h3>
         <p>
-            For nixies, we typically have three primary types of high voltage sources:<br>
-            1. Boost Converters (Transformerless, unisolated)<br>
-            2. Flyback Converters (Transformer, isolated)<br>
-            3. Mains (Either, can be isolated)<br>
+            For nixies, almost every tube is driven with 170Vdc, though higher voltages are fine as long as tube impedance is scaled
+            appropriately. We typically have three primary types of voltage sources in almost every display:
+            <h3><br></h3>
+            1. Boost Converters (Transformerless)<br>
+            2. Flyback Converters (Transformer)<br>
+            3. Mains (Either)<br>
         </p>
         <h3><br></h3>
         <h2>Boost Converters</h2>
@@ -67,12 +69,12 @@
         <h3><br></h3>
         <p>
             Flyback-style boost converters are generally the best option for nixies. They can be slightly more expensive, 
-            but theyre very efficient, have wider operating frequencies, and they are galvanically isolated.
-            Additionally, they tend to be the most compact option. Their largest downside is the cost and difficulty with
+            but theyre very efficient, and have wider operating frequencies. They can be isolated but most designs almost always share a
+            common ground. Additionally, they tend to be the most compact option. Their largest downside is the cost and difficulty with
             acquiring a transformer that meets the requirements of each converter. However, even with this challenge,
             I would say a majority of the boosts on the market are flyback-based. It is also worth noting that flybacks often
-            cannot supply as much current as inductor designs due to the winding ratings of the transformers themselves,
-            which often means larger and more expensive transformers are needed to achieve the same current ratings. However,
+            cannot supply as much current as inductor designs due to the thermal/winding ratings of the transformers themselves,
+            which often means larger and more expensive transformers are needed to achieve the same load current. However,
             for most 4 to 6-digit clock designs with small tubes, the current required is not that hard to achieve.
         </p>
         <h3><br></h3>
@@ -114,4 +116,5 @@
     </div>
 </footer>
 <script src="js/index.js"></script>
+<script src="../../js/mobile.js"></script>
 </html>
