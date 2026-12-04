@@ -59,7 +59,7 @@
     flex-direction: column;
     justify-content: start;
     align-items: center;
-    text-align: center;
+    text-align: justify;
     vertical-align: top;
     background-color: black;
     overflow: scroll;
