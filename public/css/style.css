@@ -55,6 +55,10 @@
     overflow: scroll;
 }
 
+.img_container img {
+    height: 20em;
+}
+
 .navi {
     position: fixed;
     top: 0;
@@ -175,6 +179,10 @@ input {
 input:read-only {
     border-color:#000000;
     text-align: center;
+}
+
+p:not(.mobile) {
+    max-width: 70vw;
 }
 
 /* Tube Search Stuff */

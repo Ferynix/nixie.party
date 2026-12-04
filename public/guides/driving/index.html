@@ -31,7 +31,80 @@
         <h3>Driving methods, Design ideology, Safety</h3>
     </div>
     <div class="site_content">
-        
+        <span>Before starting anything, you must understand-</span>
+        <h3><br></h3>
+        <p>
+            Nixies are driven with high voltage, often exceeding 170V. Misuse or carelessness can result in injury or even death.
+            Never handle your high-voltage source with both hands, and avoid touching electrical surfaces where possible.
+            I would not advise buying or handling high-voltage sources if you are completely new to electronics or electrical safety.
+        </p>
+        <h3><br></h3>
+        <h2>Power Supplies</h2>
+        <h3><br></h3>
+        <p>
+            For nixies, we typically have three primary types of high voltage sources:<br>
+            1. Boost Converters (Transformerless, unisolated)<br>
+            2. Flyback Converters (Transformer, isolated)<br>
+            3. Mains (Either, can be isolated)<br>
+        </p>
+        <h3><br></h3>
+        <h2>Boost Converters</h2>
+        <h3><br></h3>
+        <div class="img_container"><img src="../../img/photos/nixietester_boost.png"></div>
+        <h3><a href="https://nixietester.com/product/nixie-power-supply/">Source: Nixie Tester</a></h3>
+        <h3><br></h3>
+        <p>
+            Boosts tend to be a good middle ground for nixies. Theyre cheap, simple, and can be fairly efficient.
+            Often times the primary downside is that they usually require higher drive frequencies and duty cycles.
+            Theyre also inherently unisolated. However, this typically has no impact on their practicality or functionality,
+            as every design should include a high-voltage-tolerant diode which protects your circuitry from overvoltage.
+        </p>
+        <h3><br></h3>
+        <h2>Flyback Converters</h2>
+        <h3><br></h3>
+        <div class="img_container"><img src="../../img/photos/omnixie_flyback.png"></div>
+        <h3><a href="https://omnixie.com/products/nch6300hv-nixie-hv-power-module">Source: Omnixie</a></h3>
+        <h3><br></h3>
+        <p>
+            Flyback-style boost converters are generally the best option for nixies. They can be slightly more expensive, 
+            but theyre very efficient, have wider operating frequencies, and they are galvanically isolated.
+            Additionally, they tend to be the most compact option. Their largest downside is the cost and difficulty with
+            acquiring a transformer that meets the requirements of each converter. However, even with this challenge,
+            I would say a majority of the boosts on the market are flyback-based. It is also worth noting that flybacks often
+            cannot supply as much current as inductor designs due to the winding ratings of the transformers themselves,
+            which often means larger and more expensive transformers are needed to achieve the same current ratings. However,
+            for most 4 to 6-digit clock designs with small tubes, the current required is not that hard to achieve.
+        </p>
+        <h3><br></h3>
+        <h2>Mains Voltage (AC)</h2>
+        <h3><br></h3>
+        <div class="img_container"><img src="../../img/photos/mypic_mains_tubes.png"></div>
+        <h3>Source: Site Maintainer</h3>
+        <h3><br></h3>
+        <p>
+            Driving tubes with mains is by far the simplest and (sometimes) the most efficient. However, doing so 
+            can entail serious risks and danger to you (and your tubes) if done incorrectly. Mains has a much greater potential for
+            overcurrent, as there is no inherently OCP outside of your breakers within your home. Every design should be fused and
+            current-limited wherever possible. This however is not the most serious concern when using mains. Galvanic isolation is
+            far more important in this regard. A standard 120Vac mains receptacle will provide approximately 170Vdc when full-bridge
+            rectified and filtered, but its negative (the DC common) will not have "no potential".. Your DC common will be biased to -170Vpk,
+            which will absolutely shock you if touched. If you have a low voltage converter with its common bound to the same connection,
+            your low voltage circuitry will be fine, but it can harm you or any other device that comes in contact with it.
+            See an example below:
+        </p>
+        <h3><br></h3>
+        <div class="img_container"><img src="../../img/photos/galvanic_isolation.png"></div>
+        <h3><br></h3>
+        <p>
+            As you can see, the circuit with an isolation transformer AND the common tied to earth has a potential of 0V on the DC common.
+            It is very important that the common is biased to earth, otherwise the isolation does not help you. DO NOT tie an unisolated
+            DC Mains common to earth- it will act as a straight short and blow your rectifier apart / trip your breaker.
+            Put simply- You can absolutely use mains as a simple source of 170V (or higher, such as with 240Vac mains) but risks and
+            protections must be made in advance, otherwise you can endanger yourself and your valuable nixie tubes. For example,
+            if you were to allow DC mains to ignite a nixie tube without the proper current-limiting, it would ignite much like a flash tube.
+            You would see a bright flash of light before the tube explodes and the gas escapes. You would also likely trip your breaker.
+            So bear these things in mind before carelessly using mains with tubes. 
+        </p>
     </div>
 </body>
 <footer>
